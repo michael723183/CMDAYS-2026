@@ -1,0 +1,14 @@
+/node_modules
+/.next
+
+.env
+.env.local
+.env.production
+node_modules
+.next
+
+cmdays-admin/.env
+cmdays-admin/.env.local
+cmdays-admin/.env.production
+cmdays-admin/node_modules
+cmdays-admin/.next
